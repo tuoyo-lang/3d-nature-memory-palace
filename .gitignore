@@ -11,6 +11,7 @@ artifacts/
 *.db-shm
 *.db-journal
 *.html
+!scene_template.html
 *.zip
 
 # Python & Colab caches
