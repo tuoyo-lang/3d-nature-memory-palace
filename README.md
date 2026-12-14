@@ -27,7 +27,3 @@ Excludes local databases, .env files, and generated HTML artifacts via .gitignor
 
 Before multi-tenant deployment or untrusted external inputs, promote to Production Hardening Mode (RBAC gatekeeper, HITL staging, inbound/outbound injection firewalls, and hash-chained audit logs).
 
-
-**Line-by-Line Explanation:**
-*   Documents the 4-file architecture, one-command quickstart, and offline fallback so public visitors can run the repo in under 60 seconds.
-*   Explicitly calls out **Prototype Mode** and the **Promotion Gate** so engineering reviewers see deliberate security judgment.
