@@ -11,6 +11,7 @@ artifacts/
 *.db-shm
 *.db-journal
 *.html
+!docs/index.html
 !scene_template.html
 *.zip
 
