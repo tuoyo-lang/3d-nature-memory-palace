@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>Core Principles of Deterministic AI Agents — The Clockwork Forest of Eternal Paths</title>
+  <title>Core Principles of Deterministic AI Agents — The Clockwork Forest</title>
   <style>
     body { margin: 0; overflow: hidden; background: #0f172a; font-family: system-ui, sans-serif; color: #f8fafc; }
     #hud { position: absolute; top: 16px; left: 16px; max-width: 360px; background: rgba(15, 23, 42, 0.82); padding: 14px 16px; border-radius: 10px; border: 1px solid rgba(148, 163, 184, 0.25); }
@@ -16,7 +16,7 @@
 </head>
 <body>
   <div id="hud">
-    <h1>Core Principles of Deterministic AI Agents — The Clockwork Forest of Eternal Paths</h1>
+    <h1>Core Principles of Deterministic AI Agents — The Clockwork Forest</h1>
     <div id="station-info">Click any floating 3D symbol along the trail to inspect its memory story.</div>
     <div id="controls-hint">Left-drag: Rotate | Right-drag: Pan | Scroll: Zoom</div>
   </div>
@@ -24,7 +24,7 @@
     import * as THREE from "three";
     import { OrbitControls } from "three/addons/controls/OrbitControls.js";
 
-    const stations = [{"station_index": 1, "landmark_name": "The Obsidian Geyser", "concept_title": "Fixed Seed Initialization", "vivid_story": "A rhythmic column of dark water erupts from the earth at precisely measured intervals, mirroring the absolute consistency required by a deterministic seed.", "symbol_shape": "crystal", "accent_hex": "#1a2b3c"}, {"station_index": 2, "landmark_name": "The Copper Root Arches", "concept_title": "Immutable State Transition", "vivid_story": "Ancient roots woven from bright copper plates lock together without friction, guaranteeing that every input yields one identical, predictable pathway.", "symbol_shape": "totem", "accent_hex": "#b87333"}, {"station_index": 3, "landmark_name": "The Sapphire Basin", "concept_title": "Pure Function Execution", "vivid_story": "A tranquil, glass-clear pool reflects the exact canopy above without creating a single ripple, demonstrating computation entirely free from external side-effects.", "symbol_shape": "orb", "accent_hex": "#0f52ba"}];
+    const stations = [{"station_index": 1, "landmark_name": "The Obsidian Sluice", "concept_title": "Fixed State Initialization", "vivid_story": "A pristine mountain spring feeds into a carved black stone channel where every falling droplet follows an identical, perfectly calculated path through the moss, establishing the unyielding baseline from which all future actions flow.", "symbol_shape": "crystal", "accent_hex": "#1a2b3c"}, {"station_index": 2, "landmark_name": "The Gear-Rooted Oak", "concept_title": "Reproducible Decision Trees", "vivid_story": "An ancient oak tree whose roots are intertwined with gleaming bronze cogs, ensuring that every wind gust hitting its leaves triggers the exact same rustling pattern and branch movement every single time.", "symbol_shape": "totem", "accent_hex": "#c85a17"}, {"station_index": 3, "landmark_name": "The Reflection Pool of Truth", "concept_title": "Zero-Variance Outputs", "vivid_story": "A glassy forest pool that mirrors the canopy above with absolute mathematical perfection, refusing to ripple even when a heavy stone of random input is dropped beside its shore, proving the absolute consistency of the agent.", "symbol_shape": "orb", "accent_hex": "#2e8b57"}];
     const scene = new THREE.Scene();
     scene.background = new THREE.Color("#0f172a");
     scene.fog = new THREE.FogExp2("#1e293b", 0.032);
